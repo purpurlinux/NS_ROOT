@@ -23,7 +23,7 @@ NeoSparc exists to change that. We believe the SPARC v9 architecture has lasting
 
 ## Current Status
 
-> ⚠️ NeoSparc is in its earliest concept stage.
+> ⚠️ NeoSparc is in its earliest concept stage possible.
 
 The project is currently focused on research, architectural experimentation, and laying the groundwork for structured development. No RTL code has been committed yet. A formal roadmap is in progress.
 
